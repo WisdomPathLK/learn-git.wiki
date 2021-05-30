@@ -1,0 +1,1 @@
+* [git init and first commit](https://github.com/WisdomPathLK/learn-git/wiki/Initialization-and-first-commit)
