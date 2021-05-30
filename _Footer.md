@@ -1,0 +1,1 @@
+© All rights reserved [Wisdompath.lk](https://www.wisdompath.lk) | +94 76 199 66 04 | hello@wisdompath.lk
